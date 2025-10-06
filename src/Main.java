@@ -12,10 +12,10 @@ void main() {
     customers[3] = new Customer("Lisa","Paleo");
     customers[4] = new Customer("Marge","Nut Allergy" );
     customers[5] = new Customer("Apu", "Vegan");
-    for(int i =0; i< customers.length; i++){
-        System.out.println(customers[i]);
+    for (Customer customer : customers) {
+        System.out.println(customer);
         //System.out.println(customers[i].getMeal());
-        System.out.println(factory.getMeal(customers[i]));
+        System.out.println(factory.getMeal(customer));
         System.out.println();
     }
 
