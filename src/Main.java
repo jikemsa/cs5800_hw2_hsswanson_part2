@@ -14,7 +14,7 @@ void main() {
     customers[5] = new Customer("Apu", "Vegan");
     for (Customer customer : customers) {
         System.out.println(customer);
-        //System.out.println(customers[i].getMeal());
+        //System.out.println(customer.getMeal());
         System.out.println(factory.getMeal(customer));
         System.out.println();
     }
